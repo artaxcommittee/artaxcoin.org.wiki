@@ -1,4 +1,3 @@
-alt text
 Requirements:
 
 2,500 ARTX Tokens
